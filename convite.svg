@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" role="img" aria-labelledby="title desc">
+<title id="title">Convite de casamento de Rafael e Izabel para os padrinhos</title>
+<desc id="desc">Rafael e Izabel perguntam se vocês aceitam ser seus padrinhos. Casamento civil no cartório, sexta-feira, 8 de janeiro de 2027, às 9h20.</desc>
+<defs>
+  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffdf8"/><stop offset="1" stop-color="#f4efe3"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9c7544"/><stop offset=".5" stop-color="#d7bb82"/><stop offset="1" stop-color="#9c7544"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#09261f" flood-opacity=".22"/></filter>
+</defs>
+<rect width="390" height="844" fill="#183b33"/>
+<rect x="12" y="12" width="366" height="820" rx="24" fill="url(#paper)" filter="url(#shadow)"/>
+<rect x="22" y="22" width="346" height="800" rx="18" fill="none" stroke="#c5a66c" stroke-width="1"/>
+<rect x="28" y="28" width="334" height="788" rx="14" fill="none" stroke="#d8c9a9" stroke-width=".7"/>
+<!-- botanical corner marks -->
+<g fill="none" stroke="#82917d" stroke-width="1.15" opacity=".68">
+ <path d="M40 102C58 92 67 75 72 49M46 95C45 82 41 72 35 64M53 88C64 85 72 78 77 69M61 77C60 66 63 57 68 50"/>
+ <path d="M350 102C332 92 323 75 318 49M344 95C345 82 349 72 355 64M337 88C326 85 318 78 313 69M329 77C330 66 327 57 322 50"/>
+ <path d="M40 742C58 752 67 769 72 795M46 749C45 762 41 772 35 780M53 756C64 759 72 766 77 775M61 767C60 778 63 787 68 794"/>
+ <path d="M350 742C332 752 323 769 318 795M344 749C345 762 349 772 355 780M337 756C326 759 318 766 313 775M329 767C330 778 327 787 322 794"/>
+</g>
+<g fill="#a8b39e" opacity=".75">
+ <ellipse cx="38" cy="72" rx="4" ry="10" transform="rotate(-35 38 72)"/>
+ <ellipse cx="59" cy="68" rx="4" ry="10" transform="rotate(40 59 68)"/>
+ <ellipse cx="352" cy="72" rx="4" ry="10" transform="rotate(35 352 72)"/>
+ <ellipse cx="331" cy="68" rx="4" ry="10" transform="rotate(-40 331 68)"/>
+ <ellipse cx="38" cy="772" rx="4" ry="10" transform="rotate(35 38 772)"/>
+ <ellipse cx="59" cy="776" rx="4" ry="10" transform="rotate(-40 59 776)"/>
+ <ellipse cx="352" cy="772" rx="4" ry="10" transform="rotate(-35 352 772)"/>
+ <ellipse cx="331" cy="776" rx="4" ry="10" transform="rotate(40 331 776)"/>
+</g>
+<text x="195" y="66" text-anchor="middle" font-family="Arial,sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.2" fill="#758173">UM CONVITE DO CORAÇÃO</text>
+<circle cx="195" cy="113" r="28" fill="none" stroke="#bea16b" stroke-width="1"/>
+<circle cx="195" cy="113" r="23" fill="none" stroke="#d9c9a5" stroke-width=".7"/>
+<text x="195" y="119" text-anchor="middle" font-family="Georgia,serif" font-size="16" font-style="italic" fill="#234339">R <tspan fill="#b38d54" font-size="12">&amp;</tspan> I</text>
+<text x="195" y="190" text-anchor="middle" font-family="Georgia,serif" font-size="37" fill="#173b32">A gente vai</text>
+<text x="195" y="237" text-anchor="middle" font-family="Georgia,serif" font-size="42" font-style="italic" fill="#173b32">dizer <tspan fill="#a9824b">SIM!</tspan></text>
+<path d="M128 265H180M210 265H262" stroke="url(#gold)" stroke-width="1"/>
+<path d="M195 259l6 6-6 6-6-6z" fill="none" stroke="#b8945d" stroke-width="1"/>
+<text x="195" y="302" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" fill="#59675c">Vamos nos casar no cartório,</text>
+<text x="195" y="324" text-anchor="middle" font-family="Georgia,serif" font-size="15.5" fill="#59675c">de um jeito simples e cheio de amor.</text>
+<text x="195" y="369" text-anchor="middle" font-family="Arial,sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.1" fill="#9a8050">E TEMOS UM PEDIDO</text>
+<text x="195" y="413" text-anchor="middle" font-family="Georgia,serif" font-size="27" font-style="italic" fill="#173b32">Aceitam ser nossos</text>
+<text x="195" y="451" text-anchor="middle" font-family="Georgia,serif" font-size="32" font-style="italic" fill="#173b32">padrinhos?</text>
+<text x="195" y="483" text-anchor="middle" font-family="Georgia,serif" font-size="13.2" fill="#59675c">Ter vocês ao nosso lado vai deixar</text>
+<text x="195" y="502" text-anchor="middle" font-family="Georgia,serif" font-size="13.2" fill="#59675c">esse momento ainda mais especial.</text>
+<rect x="45" y="528" width="300" height="142" rx="16" fill="#f0ecdf" stroke="#dfd1b1" stroke-width="1"/>
+<text x="195" y="554" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" font-weight="600" letter-spacing="1.8" fill="#8c7957">NOSSO CASAMENTO CIVIL</text>
+<text x="195" y="594" text-anchor="middle" font-family="Georgia,serif" font-size="28" fill="#173b32">08 <tspan fill="#b28e58" font-size="19">·</tspan> JANEIRO</text>
+<text x="195" y="615" text-anchor="middle" font-family="Arial,sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.7" fill="#778174">SEXTA-FEIRA · 2027</text>
+<path d="M95 630H295" stroke="#d2c3a1" stroke-width="1"/>
+<text x="195" y="653" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="600" letter-spacing="2" fill="#173b32">ÀS 9H20 · NO CARTÓRIO</text>
+<text x="195" y="712" text-anchor="middle" font-family="Arial,sans-serif" font-size="9.5" font-weight="600" letter-spacing="2" fill="#9a8050">COM AMOR,</text>
+<text x="195" y="750" text-anchor="middle" font-family="Georgia,serif" font-size="29" font-style="italic" fill="#173b32">Rafael <tspan fill="#b28e58" font-size="18">&amp;</tspan> Izabel</text>
+<path d="M150 777H180M210 777H240" stroke="#d4c49f" stroke-width="1"/>
+<path d="M195 773l4 4-4 4-4-4z" fill="#b28e58"/>
+<text x="195" y="800" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" font-weight="600" letter-spacing="1.8" fill="#758173">ESPERAMOS VOCÊS!</text>
+</svg>
